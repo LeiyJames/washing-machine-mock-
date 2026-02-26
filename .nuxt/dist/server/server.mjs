@@ -1,0 +1,1 @@
+export { default } from "file:///C:/Users/presn/OneDrive/Desktop/washing/node_modules/@nuxt/vite-builder/dist/vite-node-entry.mjs"
